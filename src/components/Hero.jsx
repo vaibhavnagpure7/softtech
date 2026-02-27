@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 
 export default function Hero() {
   return (
-    <Box sx={{ p: 6, bgcolor: "#f5f5f5" }}>
+    <Box sx={{ p: 6, bgcolor: "background.default" }}>
       <Grid container spacing={4} alignItems="center">
         
         <Grid item xs={12} md={6}>

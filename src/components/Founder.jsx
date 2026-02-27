@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 
 export default function Founder() {
   return (
-    <Box sx={{ p: 8, bgcolor: "#f9fafc" }}>
+    <Box sx={{ p: 8, bgcolor:"background.paper" }}>
       <Grid container spacing={6} alignItems="center">
         
         {/* Founder Image */}
